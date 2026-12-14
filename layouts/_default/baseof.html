@@ -9,13 +9,13 @@
 </head>
 <body class="blog">
 
-{{ partial "topbar.html" (dict "kind" "blog") }}
+{{ partial "topbar.html" (dict "kind" (cond (eq .Section "blog") "blog" "page")) }}
 
 <main id="top">
 {{ block "main" . }}{{ end }}
 </main>
 
-{{ partial "footer.html" (dict "kind" "blog") }}
+{{ partial "footer.html" (dict "kind" (cond (eq .Section "blog") "blog" "page")) }}
 
 {{ partial "wa.html" (dict "text" "Hi%2C%20I%20found%20The%20CCgeeks%20and%20have%20a%20question.") }}
 

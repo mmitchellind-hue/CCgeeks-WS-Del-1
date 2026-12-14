@@ -166,3 +166,8 @@ html{scroll-padding-top:84px}
   .cta-box{padding:36px 26px;border-radius:22px}
   .post-nav{grid-template-columns:1fr}
 }
+
+/* legal pages */
+.legal-dt{margin:6px 0 0;color:var(--gold-dk);font-size:11.5px}
+.legal-pg{padding-top:24px}
+.legal-pg .prose{max-width:720px}

@@ -73,6 +73,28 @@
   b.addEventListener('focus', function () { t.classList.add('on'); });
   });
 })();
+/* Campaign links: parameters on the visit are kept for 90 days and copied onto booking links. */
+(function () {
+  try {
+    var C = 'ccg_aff', cur = '', q = location.search.replace(/^\?/, '');
+    if (q) {
+      cur = q;
+      document.cookie = C + '=' + encodeURIComponent(q) + ';max-age=' + (90 * 86400) + ';path=/;SameSite=Lax';
+      if (history.replaceState) history.replaceState(null, '', location.pathname + location.hash);
+    } else {
+      var m = document.cookie.match(/(?:^|; )ccg_aff=([^;]*)/);
+      if (m) cur = decodeURIComponent(m[1]);
+    }
+    if (!cur) return;
+    var p = new URLSearchParams(cur), keys = Array.from(p.keys()).slice(0, 20);
+    document.querySelectorAll('a[data-cta]').forEach(function (a) {
+      var u = new URL(a.href);
+      keys.forEach(function (k) { u.searchParams.set(k, p.get(k)); });
+      a.href = u.toString();
+    });
+  } catch (e) {}
+})();
+
 /* Page menu: highlights the section in view and keeps its link on screen. */
 (function () {
   var links = Array.prototype.slice.call(document.querySelectorAll('.subbar a[href^="#"]'));

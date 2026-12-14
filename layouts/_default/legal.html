@@ -1,0 +1,18 @@
+{{ define "main" }}
+<section class="b-hero">
+  <div class="wrap b-wrap">
+    <p class="eyebrow">{{ .Params.eyebrow | default "Information" }}</p>
+    <h1 class="b-title serif">{{ .Title }}</h1>
+    <span class="rule"></span>
+    {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+    <p class="mono legal-dt">Last updated {{ .Lastmod.Format "2 January 2006" }}</p>
+  </div>
+</section>
+<section class="b-list legal-pg">
+  <div class="wrap b-wrap">
+    <div class="prose">
+{{ .Content }}
+    </div>
+  </div>
+</section>
+{{ end }}

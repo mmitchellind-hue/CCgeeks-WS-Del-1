@@ -20,16 +20,16 @@
         <ul>
           <li><a href="/#team">About Us</a></li>
           <li><a href="/interest/">Interest Form</a></li>
-          <li><a href="{{ if eq .kind "blog" }}/{{ end }}#contact">Get in Touch</a></li>
-          <li><a href="{{ if eq .kind "blog" }}/{{ end }}#contact" data-mail>Collaborate</a></li>
+          <li><a href="{{ if not (in (slice "home" "workshop") .kind) }}/{{ end }}#contact">Get in Touch</a></li>
+          <li><a href="{{ if not (in (slice "home" "workshop") .kind) }}/{{ end }}#contact" data-mail>Collaborate</a></li>
         </ul>
       </nav>
       <nav aria-label="Information">
         <h4>Information</h4>
         <ul>
-          <li><span class="f-soon" aria-disabled="true">Privacy Policy <span class="soonpill">Soon</span></span></li>
-          <li><span class="f-soon" aria-disabled="true">Terms &amp; Conditions <span class="soonpill">Soon</span></span></li>
-          <li><span class="f-soon" aria-disabled="true">Disclosures <span class="soonpill">Soon</span></span></li>
+          <li><a href="/privacy-policy/" data-track="footer_legal">Privacy Policy</a></li>
+          <li><a href="/terms-and-conditions/" data-track="footer_legal">Terms &amp; Conditions</a></li>
+          <li><a href="/disclosures/" data-track="footer_legal">Disclosures</a></li>
         </ul>
       </nav>
     </div>
