@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{ partial "seo.html" . }}
+{{ partial "ga.html" . }}
+{{ partial "fonts.html" . }}
+<link rel="stylesheet" href="/css/blog.css">
+{{ block "head" . }}{{ end }}
+</head>
+<body class="blog">
+
+{{ partial "topbar.html" (dict "kind" "blog") }}
+
+<main id="top">
+{{ block "main" . }}{{ end }}
+</main>
+
+{{ partial "footer.html" (dict "kind" "blog") }}
+
+{{ partial "wa.html" (dict "text" "Hi%2C%20I%20found%20The%20CCgeeks%20and%20have%20a%20question.") }}
+
+{{ partial "toast.html" . }}
+
+<script src="/js/blog.js" defer></script>
+</body>
+</html>

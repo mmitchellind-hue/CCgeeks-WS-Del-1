@@ -1,0 +1,15 @@
+{{ define "main" }}
+<section class="b-hero">
+  <div class="wrap b-wrap">
+    <p class="eyebrow">Topic</p>
+    <h1 class="b-title serif">{{ .Title }}</h1>
+    <span class="rule"></span>
+    <p class="lead"><a href="/blog/">&larr; All posts</a></p>
+  </div>
+</section>
+<section class="b-list">
+  <div class="wrap b-wrap">
+    {{- range .Pages.ByDate.Reverse }}{{ partial "post-card.html" . }}{{ end }}
+  </div>
+</section>
+{{ end }}

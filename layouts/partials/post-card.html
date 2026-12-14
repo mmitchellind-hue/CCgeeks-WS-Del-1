@@ -1,0 +1,11 @@
+<article class="pc">
+  <div class="pc-t">
+    <p class="mono pc-m">{{ .Date.Format "2 January 2006" }} · {{ .ReadingTime }} min read</p>
+    <h2 class="serif"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <p class="pc-d">{{ .Description | default (.Summary | plainify) }}</p>
+    <a class="pc-more mono" href="{{ .RelPermalink }}" aria-label="Read: {{ .Title }}">Read the post <span aria-hidden="true">&rarr;</span></a>
+  </div>
+  {{- with .Params.image }}
+  <a class="pc-img" href="{{ $.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ . }}" alt="" loading="lazy"></a>
+  {{- end }}
+</article>

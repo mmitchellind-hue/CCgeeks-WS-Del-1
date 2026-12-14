@@ -1,0 +1,58 @@
+{{ define "head" }}
+{{- $a := index hugo.Data.authors (.Params.author | default "") -}}
+{{- $name := cond (isset $a "name") $a.name (.Params.author | default site.Params.defaultAuthor) -}}
+{{- $ld := dict "@context" "https://schema.org" "@type" "BlogPosting" "headline" .Title "description" (.Description | default (.Summary | plainify | truncate 170)) "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "mainEntityOfPage" .Permalink "image" (.Params.image | default "/images/og.jpg" | absURL) "author" (dict "@type" "Person" "name" $name) "publisher" (dict "@type" "Organization" "name" site.Title "url" site.Home.Permalink) -}}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+{{ end }}
+{{ define "main" }}
+{{- $a := index hugo.Data.authors (.Params.author | default "") -}}
+{{- $cta := site.Params.postCta -}}
+<article class="post">
+  <header class="wrap post-h">
+    <p class="mono post-m"><a href="/blog/">The Blog</a> · {{ .Date.Format "2 January 2006" }} · {{ .ReadingTime }} min read</p>
+    <h1 class="serif">{{ .Title }}</h1>
+    {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+    <span class="rule"></span>
+  </header>
+  {{- with .Params.image }}
+  <figure class="wrap post-cover"><img src="{{ . }}" alt="{{ $.Params.imageAlt }}"></figure>
+  {{- end }}
+  <div class="wrap post-b">
+    <div class="prose">
+{{ .Content }}
+    </div>
+    {{- with .Params.tags }}
+    <p class="tags">{{ range . }}<a class="tag mono" href="{{ printf "/tags/%s/" (. | urlize) }}">{{ . }}</a>{{ end }}</p>
+    {{- end }}
+    <footer class="post-f">
+      {{- if isset $a "name" }}
+      <div class="by">
+        <img src="{{ $a.photo }}" alt="" width="64" height="64" loading="lazy">
+        <p><span class="mono">Written by</span><b>{{ $a.name }}</b><span>{{ $a.role }}{{ with $a.x }} · <a href="{{ . }}" target="_blank" rel="noopener">X</a>{{ end }}</span></p>
+      </div>
+      {{- else }}
+      <p class="by-plain"><span class="mono">Written by</span> <b>{{ .Params.author | default site.Params.defaultAuthor }}</b></p>
+      {{- end }}
+      <p class="legal">Educational content only, not financial advice. Not affiliated with any bank, airline or hotel programme. Programme rules and fees change often, so check the current terms before you act.</p>
+    </footer>
+  </div>
+  {{- if and $cta.enabled (not .Params.hideCta) }}
+  <section class="post-cta">
+    <div class="wrap">
+      <div class="cta-box">
+        <p class="eyebrow">{{ $cta.eyebrow }}</p>
+        <h2 class="serif">{{ $cta.title }}</h2>
+        <p>{{ $cta.text }}</p>
+        <a class="btn gl" href="{{ $cta.url }}" data-track="blog_cta">{{ $cta.label }} <svg width="18" height="10" viewBox="0 0 30 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h27M21 1l7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+  {{- end }}
+  {{- if or .PrevInSection .NextInSection }}
+  <nav class="wrap post-nav" aria-label="More posts">
+    {{ with .NextInSection }}<a href="{{ .RelPermalink }}"><span class="mono">&larr; Newer</span><b class="serif">{{ .Title }}</b></a>{{ else }}<span></span>{{ end }}
+    {{ with .PrevInSection }}<a class="r" href="{{ .RelPermalink }}"><span class="mono">Older &rarr;</span><b class="serif">{{ .Title }}</b></a>{{ else }}<span></span>{{ end }}
+  </nav>
+  {{- end }}
+</article>
+{{ end }}

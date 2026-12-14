@@ -1,0 +1,16 @@
+# One entry per writer. In a post's front matter, write: author: "ankit-dewan"
+ankit-dewan:
+  name: "Ankit Dewan"
+  role: "Runs his own tech business"
+  photo: "/images/team-ankit.jpg"
+  x: "https://x.com/ankitdewan"
+manish-golcha:
+  name: "Manish Golcha"
+  role: "Senior Director in a Tech Company"
+  photo: "/images/team-manish.jpg"
+  x: "https://x.com/man1sh_golcha"
+prashant-gautam:
+  name: "Prashant Gautam"
+  role: "Senior VP in Banking Sector"
+  photo: "/images/team-prashant.jpg"
+  x: "https://x.com/prashantnhn"

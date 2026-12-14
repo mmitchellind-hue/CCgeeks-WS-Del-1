@@ -1,0 +1,35 @@
+{{- $isPost := and (eq .Section "blog") (eq .Kind "page") -}}
+{{- $inBlog := or (eq .Section "blog") (eq .Kind "term") -}}
+{{- $title := .Params.pageTitle | default (printf "%s · %s" .Title site.Title) -}}
+{{- if .IsHome }}{{ $title = .Params.pageTitle | default site.Title }}{{ end -}}
+{{- $desc := .Description | default (.Summary | plainify | truncate 170) -}}
+{{- $ogTitle := .Params.ogTitle | default $title -}}
+{{- $ogDesc := .Params.ogDescription | default $desc -}}
+{{- $img := .Params.image | default "/images/og.jpg" | absURL -}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+{{- if or .Params.noindex (and $inBlog (not site.Params.blogLive)) }}
+<meta name="robots" content="noindex, nofollow">
+{{- end }}
+<meta property="og:type" content="{{ if $isPost }}article{{ else }}website{{ end }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:title" content="{{ $ogTitle }}">
+<meta property="og:description" content="{{ $ogDesc }}">
+<meta property="og:image" content="{{ $img }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+{{- if $isPost }}
+<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+{{- if not .Lastmod.IsZero }}
+<meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">
+{{- end }}
+{{- end }}
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{{ .Permalink }}">
+{{- if site.Params.blogLive }}
+<link rel="alternate" type="application/rss+xml" title="{{ site.Title }} blog" href="{{ "blog/index.xml" | absURL }}">
+{{- end }}
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 22'%3E%3Crect x='1' y='1' width='28' height='20' rx='3.5' fill='%23FFFDFA' stroke='%230B1B33' stroke-width='2'/%3E%3Crect x='5' y='6' width='7' height='5.5' rx='1.2' fill='%23A8722A'/%3E%3C/svg%3E">

@@ -1,0 +1,24 @@
+{{ define "main" }}
+<section class="b-hero">
+  <div class="wrap b-wrap">
+    <p class="eyebrow">The Blog</p>
+    <h1 class="b-title serif">{{ .Title }}</h1>
+    <span class="rule"></span>
+    {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+  </div>
+</section>
+<section class="b-list">
+  <div class="wrap b-wrap">
+    {{- $pag := .Paginate (.RegularPages.ByDate.Reverse) }}
+    {{- range $pag.Pages }}{{ partial "post-card.html" . }}{{ end }}
+    {{- if not .RegularPages }}<p class="b-empty">The first posts are on their way.</p>{{ end }}
+    {{- if gt $pag.TotalPages 1 }}
+    <nav class="pager mono" aria-label="Pages">
+      {{ if $pag.HasPrev }}<a href="{{ $pag.Prev.URL }}">&larr; Newer</a>{{ else }}<span></span>{{ end }}
+      <span>Page {{ $pag.PageNumber }} of {{ $pag.TotalPages }}</span>
+      {{ if $pag.HasNext }}<a href="{{ $pag.Next.URL }}">Older &rarr;</a>{{ else }}<span></span>{{ end }}
+    </nav>
+    {{- end }}
+  </div>
+</section>
+{{ end }}

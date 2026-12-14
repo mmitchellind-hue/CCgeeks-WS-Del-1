@@ -1,0 +1,41 @@
+<footer>
+  <div class="wrap foot">
+    <div class="foot-g">
+      <div>
+        <span class="fl">The <span>CC</span>geeks</span>
+        <p class="fd">A community brought together by a shared passion for Credit Cards, Points &amp; Miles.</p>
+        <div class="fsoc"><a href="https://www.instagram.com/theccgeeks/" target="_blank" rel="noopener" aria-label="The CCgeeks on Instagram" data-track="social_instagram_f"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg></a><a href="https://x.com/TheCCgeeks" target="_blank" rel="noopener" aria-label="The CCgeeks on X" data-track="social_x_f"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></div>
+      </div>
+      <nav aria-label="Explore">
+        <h4>Explore</h4>
+        <ul>
+          {{ if site.Params.blogLive }}<li><a href="/blog/" data-track="footer_blog">Blog</a></li>{{ else }}<li><span class="f-soon" aria-disabled="true">Blog <span class="soonpill">Soon</span></span></li>{{ end }}
+          <li><a href="/#action">The BIG Meet-up</a></li>
+          <li><a href="/workshop/">The Inner Circle</a></li>
+          <li><span class="f-soon" aria-disabled="true">Consultation <span class="soonpill">Soon</span></span></li>
+        </ul>
+      </nav>
+      <nav aria-label="Community">
+        <h4>Community</h4>
+        <ul>
+          <li><a href="/#team">About Us</a></li>
+          <li><a href="/interest/">Interest Form</a></li>
+          <li><a href="{{ if eq .kind "blog" }}/{{ end }}#contact">Get in Touch</a></li>
+          <li><a href="{{ if eq .kind "blog" }}/{{ end }}#contact" data-mail>Collaborate</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Information">
+        <h4>Information</h4>
+        <ul>
+          <li><span class="f-soon" aria-disabled="true">Privacy Policy <span class="soonpill">Soon</span></span></li>
+          <li><span class="f-soon" aria-disabled="true">Terms &amp; Conditions <span class="soonpill">Soon</span></span></li>
+          <li><span class="f-soon" aria-disabled="true">Disclosures <span class="soonpill">Soon</span></span></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-b">
+      <span>© 2026 The CCgeeks. All rights reserved.</span>
+      <span>Educational content only, not financial advice. Not affiliated with any bank, airline or hotel programme.</span>
+    </div>
+  </div>
+</footer>

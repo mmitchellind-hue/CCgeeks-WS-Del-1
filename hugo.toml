@@ -1,0 +1,40 @@
+baseURL = "https://theccgeeks.in/"
+locale = "en-IN"
+title = "The CCgeeks"
+enableRobotsTXT = true
+disableKinds = ["taxonomy"]
+summaryLength = 40
+disableHugoGeneratorInject = true
+
+[pagination]
+  pagerSize = 10
+
+[taxonomies]
+  tag = "tags"
+
+[markup.goldmark.renderer]
+  unsafe = true            # lets a post contain raw HTML, such as an embedded video
+
+[markup.goldmark.extensions.typographer]
+  disable = true           # keeps -- and --- exactly as typed (no automatic dashes)
+
+[outputs]
+  home = ["HTML"]
+  section = ["HTML", "RSS"]
+
+[params]
+  # Flip to true on the day the blog should go public.
+  # false = blog pages are built but hidden: no menu or footer link, no search indexing, not in the sitemap.
+  blogLive = false
+  gaID = "G-8CH2NRXG2P"
+  waNumber = "919891269433"
+  ticketURL = "https://growezy.club/ccgeeks-meetups/mumbai-workshop-27"
+  defaultAuthor = "Ankit Dewan"
+
+  [params.postCta]
+    enabled = true
+    eyebrow = "The Inner Circle"
+    title = "Learn this hands-on, in one day."
+    text = "A points and miles workshop in an intimate setting. Mumbai, Sunday 7 February 2027."
+    label = "Know more"
+    url = "/workshop/"

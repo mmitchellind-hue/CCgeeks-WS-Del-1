@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{ partial "seo.html" . }}
+<link rel="preload" as="image" href="/images/workshop-hero.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationEvent","name":"The Inner Circle: A Points & Miles Workshop","description":"A tailored, in-person, single-day workshop on credit card points and miles: The Points Engine (earn) and The Art of Redemption (burn).","startDate":"2027-02-07T09:30:00+05:30","endDate":"2027-02-07T17:00:00+05:30","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"Place","name":"Near Mumbai Airport","address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressCountry":"IN"}},"organizer":{"@type":"Organization","name":"The CCgeeks","url":"https://theccgeeks.in/"},"offers":[{"@type":"Offer","name":"Early Bird","price":"15000","priceCurrency":"INR","validThrough":"2027-01-10T23:59:59+05:30","availability":"https://schema.org/InStock","url":"https://growezy.club/ccgeeks-meetups/mumbai-workshop-27"},{"@type":"Offer","name":"Regular","price":"17700","priceCurrency":"INR","validFrom":"2027-01-08T00:00:00+05:30","availability":"https://schema.org/InStock","url":"https://growezy.club/ccgeeks-meetups/mumbai-workshop-27"}]}</script>
+{{ partial "ga.html" . }}
+{{ partial "fonts.html" . }}
+<link rel="stylesheet" href="/css/workshop.css">
+</head>
+<body>
+
+{{ partial "topbar.html" (dict "kind" "workshop") }}
+
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <img class="hero-img" src="/images/workshop-hero.jpg" alt="A woman in a sun hat watching a sunset over a coastal town, a business class seat by a cabin window, and an infinity pool beside a villa" fetchpriority="high">
+  <div class="hero-shade"></div>
+  <div class="wrap" style="width:100%">
+    <div class="hero-in">
+      <div style="display:flex;flex-direction:column;gap:22px">
+        <p class="eyebrow" style="font-size:15px;font-weight:800;letter-spacing:0.2em">A tailored workshop on credit card points &amp; miles</p>
+        <span class="rule"></span>
+      </div>
+      <h1 class="serif h1">Learn The Art of Turning Points into <span class="gold">Extraordinary Experiences.</span></h1>
+      <p class="lead">Make your credit cards, points and miles work together for better holidays, Business Class flights and exceptional hotel stays.</p>
+      <div class="hero-cta">
+        <a class="btn" href="{{ site.Params.ticketURL }}" data-cta data-track="hero_reserve" target="_blank" rel="noopener">Reserve My Spot
+          <svg width="22" height="12" viewBox="0 0 30 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h27M21 1l7 7-7 7"/></svg>
+        </a>
+        <a class="btn-o" href="#plan">See the Day</a>
+      </div>
+      <p class="mono hero-note">Near Mumbai Airport · Sun, 7 Feb 2027 · 9:30 AM to 5:00 PM</p>
+      <p class="hero-guest">With special guest <a href="#guest">Ameya Karve</a>, flying-in for Mumbai.</p>
+    </div>
+  </div>
+</header>
+
+<!-- ============ WHY ============ -->
+<section class="sheet" id="why">
+  <div class="why-bg" aria-hidden="true"></div>
+  <div class="wrap why-in" style="padding-block:112px 116px">
+    <div class="why-c rv">
+      <span class="why-q serif" aria-hidden="true">&ldquo;</span>
+      <h2 class="serif why-big">The problem isn’t a lack of information.<br><span class="gold">It’s the gap between knowing what is possible and knowing how to make it happen for yourself.</span></h2>
+      <span class="why-rule" aria-hidden="true"></span>
+      <p>That’s why we created a personalised, hands-on workshop that starts with a detailed pre-workshop questionnaire and ends with something far more useful than a notebook full of notes: a practical understanding of how to put your points to work, identify opportunities and plan your next trip more strategically.</p>
+      <p>From making your holidays more affordable to exploring Business Class flights and exceptional hotel stays, we’ll help you learn how to find the opportunities that fit your goals.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IS IT FOR YOU ============ -->
+<section class="for" id="for-you">
+    <div class="wrap for-in" style="padding-block:104px 108px">
+    <div class="for-g">
+      <div class="for-head rv">
+        <p class="eyebrow">Is it for you?</p>
+        <h2 class="serif h2">This Workshop<br>is for you if<span class="gold">&hellip;</span></h2>
+        <p class="for-lead serif">You don’t need to know everything about miles and points before you walk in. <span class="gold">You just need to be curious about what your spending could unlock.</span></p>
+      </div>
+      <div class="pf rv" style="--d:.1s">
+        <div class="pf-top mono"><span>Pre-flight check</span><span>Tick all that apply</span></div>
+        <ul class="check">
+        <li class="rv"><span class="tk" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="3" y="12" width="28" height="28" rx="5"/><path class="m" d="M9 25.5l7 7.5C22 22 31 11 41 4"/></svg></span><div><h3 class="serif">You spend ₹20 lakh or more a year.</h3><p>Whether you’re a business owner or a working professional, your everyday spending could be doing more for your travel.</p></div></li>
+        <li class="rv" style="--d:0.07s"><span class="tk" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="3" y="12" width="28" height="28" rx="5"/><path class="m" d="M9 25.5l7 7.5C22 22 31 11 41 4"/></svg></span><div><h3 class="serif">You enjoy travelling well.</h3><p>You appreciate luxury hotels, memorable vacations, comfortable flights and an elevated travel experience, and you’re curious about how to get more of them.</p></div></li>
+        <li class="rv" style="--d:0.14s"><span class="tk" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="3" y="12" width="28" height="28" rx="5"/><path class="m" d="M9 25.5l7 7.5C22 22 31 11 41 4"/></svg></span><div><h3 class="serif">You want more from the money you already spend.</h3><p>You’re not necessarily looking to spend more on travel. You want to become smarter about earning, transferring and redeeming your rewards.</p></div></li>
+        <li class="rv" style="--d:0.21000000000000002s"><span class="tk" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="3" y="12" width="28" height="28" rx="5"/><path class="m" d="M9 25.5l7 7.5C22 22 31 11 41 4"/></svg></span><div><h3 class="serif">You want a strategy, not another list of credit cards.</h3><p>You’re ready to understand how the different pieces fit together and apply that knowledge to your own situation.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT PLAYS OUT ============ -->
+<section class="plan on-d" id="plan">
+  <div class="wrap" style="padding-block:112px 112px">
+    <div class="plan-head rv">
+      <div style="display:flex;flex-direction:column;gap:16px;max-width:720px">
+        <p class="eyebrow">The Inner Circle: A Points &amp; Miles Workshop</p>
+        <h2 class="serif h2">One day. <span class="gold">Earn it. Burn it.</span></h2>
+        <p class="lead">A full day, in an intimate setting, on what matters most: using your points to travel better. First, build the engine that earns. Then, learn the art of redeeming.</p>
+      </div>
+      <div class="daybar mono"><span>Sun, 7 Feb 2027</span><span>9:30 AM to 5:00 PM</span><span>Near Mumbai Airport</span></div>
+    </div>
+
+    <div class="parts">
+      <article class="part rv">
+        <div class="p-top"><span class="mono p-tag">Part 1 · Earn</span><span class="p-num">01</span></div>
+        <h3 class="serif">The Points Engine</h3>
+        <p class="p-tag2">Build your stack. Optimise your spend.</p>
+        <p class="p-desc">The old nitro boosts are gone. It’s time to rethink your card strategy and build a points engine that delivers.</p>
+        <ul class="p-list">
+          <li><span class="n">01</span><div><b>Build Your Arsenal</b><span>Which cards deserve a place in your wallet?</span></div></li>
+          <li><span class="n">02</span><div><b>The Perfect Stack</b><span>How to make your cards work together.</span></div></li>
+          <li><span class="n">03</span><div><b>Optimise Existing Spend</b><span>Earn more without spending more.</span></div></li>
+          <li><span class="n">04</span><div><b>Beyond the Boosts</b><span>Build a sustainable points-earning strategy.</span></div></li>
+        </ul>
+      </article>
+
+      <article class="part rv" style="--d:.1s">
+        <div class="p-top"><span class="mono p-tag">Part 2 · Burn</span><span class="p-num">02</span></div>
+        <h3 class="serif">The Art of Redemption</h3>
+        <p class="p-tag2">The old sweet spots are gone. Welcome to the post-apocalyptic points world.</p>
+        <p class="p-desc">Devaluations have changed the redemption landscape, but the game is far from over. It’s time to rethink your strategy.</p>
+        <ul class="p-list">
+          <li><span class="n">01</span><div><b>Find New Sweet Spots</b><span>Discover opportunities beyond the obvious.</span></div></li>
+          <li><span class="n">02</span><div><b>Explore Loyalty Programmes</b><span>Understand airline and hotel redemption possibilities.</span></div></li>
+          <li><span class="n">03</span><div><b>Master Transfer Strategies</b><span>Know where and when to move your points.</span></div></li>
+          <li><span class="n">04</span><div><b>Adapt to Devaluations</b><span>Navigate changing rules and keep finding value in your points.</span></div></li>
+        </ul>
+      </article>
+    </div>
+    <p class="plan-foot rv">And the day closes with a live Q&amp;A and the steps to take once you leave the room.</p>
+  </div>
+</section>
+
+<!-- ============ WHAT YOU TAKE AWAY ============ -->
+<section class="take" id="takeaway">
+  <div class="wrap" style="padding-block:108px 112px">
+    <div class="take-g">
+      <div class="rv" style="display:flex;flex-direction:column;gap:16px">
+        <p class="eyebrow">What you’ll take away</p>
+        <h2 class="serif h2">More than <span class="gold">a notebook of notes.</span></h2>
+        <p class="lead">Practical understanding, the right people and the material to keep going once the day is over.</p>
+      </div>
+      <ul class="rv" style="--d:.1s">
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div><h3 class="serif">A community that plays the same game</h3><p>A community of like-minded individuals who play the same game.</p></div></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><div><h3 class="serif">A personal consultation</h3><p>A complimentary 30-minute one-on-one online consultation, to be used within 3 months.</p></div></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></span><div><h3 class="serif">Workshop resources</h3><p>Key takeaways and tools to put your learning into practice.</p></div></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></span><div><h3 class="serif">Reference material</h3><p>Guides and checklists to revisit when planning your redemptions.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FROM OUR EARLIER EVENTS ============ -->
+<section class="events" id="events">
+  <div class="wrap" style="padding-block:108px 112px">
+    <div class="rv" style="display:flex;flex-direction:column;gap:16px;max-width:760px">
+      <p class="eyebrow">The room, as it was</p>
+      <h2 class="serif h2">From our <span class="gold">earlier events</span></h2>
+      <p class="lead">A few moments from our earlier meet-ups and workshops.</p>
+    </div>
+    <div class="reels rv">
+      <div class="reel" id="reel1">
+        <video muted loop playsinline preload="metadata" poster="/images/reel-1-poster.jpg" aria-label="A short video from an earlier CCgeek Junta meet-up, plays when you hover over it"><source src="/videos/reel-1.mp4" type="video/mp4"></video>
+        <span class="vhint"><i><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 0.5v11l10-5.5z"/></svg></i><span class="vt">Hover to play</span></span>
+        <button type="button" class="vsnd" aria-label="Turn sound on or off"><svg class="s-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg><svg class="s-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></button>
+      </div>
+      <div class="reel" id="reel2">
+        <video muted loop playsinline preload="metadata" poster="/images/reel-2-poster.jpg" aria-label="A participant shares how the workshop went. Plays when you hover over it"><source src="/videos/reel-2.mp4" type="video/mp4"></video>
+        <span class="vhint"><i><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 0.5v11l10-5.5z"/></svg></i><span class="vt">Hover to play</span></span>
+        <button type="button" class="vsnd" aria-label="Turn sound on or off"><svg class="s-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg><svg class="s-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></button>
+      </div>
+      <div class="reel" id="reel3">
+        <video muted loop playsinline preload="metadata" poster="/images/reel-3-poster.jpg" aria-label="Another participant shares their experience of the workshop. Plays when you hover over it"><source src="/videos/reel-3.mp4" type="video/mp4"></video>
+        <span class="vhint"><i><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 0.5v11l10-5.5z"/></svg></i><span class="vt">Hover to play</span></span>
+        <button type="button" class="vsnd" aria-label="Turn sound on or off"><svg class="s-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg><svg class="s-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></button>
+      </div>
+      <div class="reel" id="reel4">
+        <video muted loop playsinline preload="metadata" poster="/images/reel-4-poster.jpg" aria-label="Scenes from the workshop room and a participant saying how it went. Plays when you hover over it"><source src="/videos/reel-4.mp4" type="video/mp4"></video>
+        <span class="vhint"><i><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 0.5v11l10-5.5z"/></svg></i><span class="vt">Hover to play</span></span>
+        <button type="button" class="vsnd" aria-label="Turn sound on or off"><svg class="s-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg><svg class="s-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHO WE ARE ============ -->
+<section class="team" id="team">
+  <div class="wrap" style="padding-block:112px 120px">
+    <div class="team-intro rv">
+      <p class="eyebrow">Who we are</p>
+      <h2 class="serif h2">Three individuals. <span class="gold">One shared obsession.</span></h2>
+      <p class="tp0">We’re the people who spend an unreasonable amount of time figuring out how credit cards, airline miles and hotel loyalty programmes fit together. We’ve booked trips using points, explored loyalty programme sweet spots and learnt (sometimes the hard way) which strategies work, which don’t, and where the fine print matters.</p>
+    </div>
+    <ul class="pillars rv">
+      <li>Real experiences.</li><li>Real numbers.</li><li>Practical strategies.</li><li>No one-size-fits-all answers.</li>
+    </ul>
+
+    <div class="hosts">
+      <article class="hr rv" style="--d:0s">
+        <div class="tp-pic"><img loading="lazy" decoding="async" src="/images/team-ankit.jpg" alt="Ankit Dewan"></div>
+        <div class="hr-id">
+          <h3 class="serif">Ankit Dewan</h3>
+          <span class="chip">Runs his own tech business</span>
+          <a class="xh" href="https://x.com/ankitdewan" target="_blank" rel="noopener">@ankitdewan</a>
+          <p class="lede">Life is too short for ordinary experiences.</p>
+        </div>
+        <div class="hr-bio">
+          <p>Give him luxury hotels, premium travel and exceptional experiences, and he’s in his element. Long before miles and points, he was already living the luxury travel lifestyle. Now, he has elevated it further!</p>
+          <details class="more"><summary class="mono">See more</summary><div class="rest"><p>If you ever met Ankit, you would never guess that this guy runs his own tech business. You would hear about his experiences, ranging from staying in a presidential suite for free to travelling business class with his family by paying just ten thousand rupees, and his never-ending recommendations about the food he has eaten all over the world. But if you really want him to get going, ask him about his escapades with credit cards, and the various deals and hacks he keeps finding!</p></div></details>
+        </div>
+      </article>
+      <article class="hr hr-flip rv" style="--d:0.05s">
+        <div class="tp-pic"><img loading="lazy" decoding="async" src="/images/team-manish.jpg" alt="Manish Golcha"></div>
+        <div class="hr-id">
+          <h3 class="serif">Manish Golcha</h3>
+          <span class="chip">Senior Director in a Tech Company</span>
+          <a class="xh" href="https://x.com/man1sh_golcha" target="_blank" rel="noopener">@man1sh_golcha</a>
+          <p class="lede">Hunting down their Business Class seats is his part of the adventure.</p>
+        </div>
+        <div class="hr-bio">
+          <p>Manish is still on one family holiday when he’s already booking his next redemption. He has done multiple vacations in a single year, some stretching as long as five weeks, while still working remotely.</p>
+          <details class="more"><summary class="mono">See more</summary><div class="rest"><p>With the discipline of a Shaolin monk, this Senior Director in a Tech Company codes, attends global meetings, and still pulls off more leisure travel in a year than most people do in a lifetime!</p><p>And he holidays in style too. His typical holiday begins with a free chauffeur-driven airport drop, courtesy of his credit cards. A free Meet &amp; Greet at the airport escorts him and his family to the Business Class lounge, before they take off in their Business Class seats, powered by points and miles. And he doesn’t pay cash for most of the hotels either!</p></div></details>
+        </div>
+      </article>
+      <article class="hr rv" style="--d:0.1s">
+        <div class="tp-pic"><img loading="lazy" decoding="async" src="/images/team-prashant.jpg" alt="Prashant Gautam"></div>
+        <div class="hr-id">
+          <h3 class="serif">Prashant Gautam</h3>
+          <span class="chip">Senior VP in Banking Sector</span>
+          <a class="xh" href="https://x.com/prashantnhn" target="_blank" rel="noopener">@prashantnhn</a>
+          <p class="lede">It started with TV shows about the world’s greatest hotels.</p>
+        </div>
+        <div class="hr-bio">
+          <p>A guy who loves collecting elite statuses, he puts hotel loyalty programmes, premium credit cards and miles into a mix, from which he generates holidays to drool over!</p>
+          <details class="more"><summary class="mono">See more</summary><div class="rest"><p>A young boy watching, amazed, imagining what it would be like to stay there. Years later, he’s living the experiences he once watched on screen. A Senior VP in the Banking Sector, he travels for both work and pleasure. But whenever he does, it is always in style!</p><p>Over the years, he has done it all: Business Class, First Class, luxury stays, unique experiences. Ask him about your next trip, and he will suggest four ways you could use your points to get there. This is a guy who can tell you about award seat availability and airline fare rules probably when he is half asleep!</p></div></details>
+        </div>
+      </article>
+          </div>
+
+    <aside class="guest rv" id="guest" aria-label="Special guest">
+      <div class="guest-pic"><img loading="lazy" decoding="async" src="/images/team-ameya.jpg" alt="Ameya Karve"></div>
+      <div class="guest-id">
+        <span class="mono guest-k">Special guest · Flying in for Mumbai</span>
+        <h3 class="serif">Ameya Karve</h3>
+        <a class="xh" href="https://x.com/ameyakarve" target="_blank" rel="noopener">@ameyakarve</a>
+        <p class="guest-l">The OG of points &amp; miles.</p>
+      </div>
+      <div class="guest-bio">
+        <p>Ameya needs no introduction in the world of points and miles. For the uninitiated, he’s the OG who added the term double-dip to most of our vocabularies, and the person who discovered many of the hacks we use every day.</p>
+        <p>A serial credit card and air miles optimiser, he writes the <a href="https://doubledip.in/" target="_blank" rel="noopener">DoubleDip blog</a> and built the incredible <a href="https://milesvault.com/" target="_blank" rel="noopener">Miles Vault</a> tool. He is, quite simply, the Geek-in-Chief!</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq">
+  <div class="wrap" style="padding-block:108px 112px">
+    <div class="faq-g">
+      <div class="rv" style="display:flex;flex-direction:column;gap:16px">
+        <p class="eyebrow">Before you book</p>
+        <h2 class="serif h2">Frequently asked <span class="gold">questions</span></h2>
+        <p class="lead">Something not answered here? Write to us or message us on WhatsApp. Details are at the bottom of the page.</p>
+      </div>
+      <div class="qs rv" style="--d:.1s">
+        <details><summary>What is included in the registration fee?</summary><p>The full-day, in-person workshop from 9:30 AM to 5:00 PM, with lunch and tea/coffee through the day. You also take home workshop resources, reference guides and checklists, and get a complimentary 30-minute one-on-one online consultation to use within 3 months of the workshop.</p></details>
+        <details><summary>Are lunch and refreshments provided?</summary><p>Yes. Lunch, tea and coffee are provided for all participants. We’ll keep you well fed through the day, so you can stay focused on the learning.</p></details>
+        <details><summary>What will the day cover?</summary><p>Two parts. The Points Engine is about earning: which cards deserve a place in your wallet, how to stack them, and how to earn more from the spend you already have. The Art of Redemption is about burning: finding new sweet spots, understanding airline and hotel programmes, transfer strategies and adapting to devaluations.</p></details>
+        <details><summary>What is the Early Bird price, and until when?</summary><p>The Early Bird price is ₹15,000 until 10th January 2027. After that, the workshop fee is ₹17,700. If you registered your interest with us beforehand, you will receive a special discount code on your WhatsApp. Not received it? <a href="#contact">Contact us</a>.</p></details>
+        <details><summary>What payment methods are supported if I pay for the Workshop?</summary><p>It is a CCgeeks event, so naturally major Visa, MasterCard &amp; RuPay credit cards are accepted. The gateway gives a friendly MCC of 5817. But it wouldn’t be complete without the CCgeeks official currency, Amazon Pay, and thus, it is naturally supported too!</p></details>
+        <details><summary>Can I bring my spouse or partner?</summary><p>Yes, you can. Each attendee needs their own seat, but we offer 50% discount on any additional seats booked by the same participant for their spouses or partners. Since many families pool their points, this one comes up a lot. Please contact us about how to book the discounted seats.</p></details>
+        <details><summary>Should I bring a laptop?</summary><p>It is optional. A laptop can be handy if you want to follow along as we search for award flights and hotels. But a phone or a tablet works fine as well, and you can simply take notes.</p></details>
+        <details><summary>Where exactly is the venue, and how big is the group?</summary><p>The workshop is near Mumbai Airport. We share the exact address with registered participants. Seats are limited, so the group stays small enough for real questions and conversation.</p></details>
+        <details><summary>Can I cancel or transfer my seat?</summary><p>The fee is non-refundable. If you cannot make it, you can transfer your seat to someone else.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESERVE ============ -->
+<section class="reserve on-d" id="reserve">
+  <div class="wrap why-in" style="padding-block:112px 116px">
+    <div class="res-g">
+      <div class="res-l rv">
+        <p class="eyebrow">Reserve your seat</p>
+        <h2 class="serif h2">Ready to make your points <span class="gold">work harder?</span></h2>
+        <p>We invite you to a private, closed-room workshop, with a small group of people eager to level up their points and miles game. It gives you more room for questions, conversations and learning together, and gives us ample opportunity to share our passion with you!</p>
+        <div class="tiles">
+          <div class="tile"><span class="mono">Date</span><b>Sun, 7 Feb 2027</b></div>
+          <div class="tile"><span class="mono">Time</span><b>9:30 AM to 5:00 PM</b><small>IST</small></div>
+          <div class="tile"><span class="mono">Venue</span><b>Near Mumbai Airport</b><small>Exact address shared with participants</small></div>
+        </div>
+      </div>
+
+      <div class="pricebox rv" style="--d:.1s">
+        <span class="mono eb-only">Early Bird, till 10 January 2027</span>
+        <span class="mono eb-over-only">Workshop fee</span>
+        <div class="price">
+          <span class="amt eb-only">₹15,000</span>
+          <span class="was eb-only">₹17,700</span>
+          <span class="amt eb-over-only">₹17,700</span>
+        </div>
+        <p class="until eb-only">Regular price <b>₹17,700</b> from 11 January 2027.</p>
+        <p class="until eb-over-only">The Early Bird price (₹15,000) has ended.</p>
+        <div class="code">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12Z"/></svg></span>
+          <p><b>Registered your interest earlier?</b> You will receive a special discount code on your WhatsApp. Not received it? <a href="#contact">Contact us</a>.</p>
+        </div>
+        <a class="btn" href="{{ site.Params.ticketURL }}" data-cta data-track="reserve_main" target="_blank" rel="noopener">Reserve My Spot
+          <svg width="22" height="12" viewBox="0 0 30 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h27M21 1l7 7-7 7"/></svg>
+        </a>
+        <p class="tag">Don’t learn one great redemption. Learn how to find them.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact-s" id="contact">
+  <div class="wrap" style="padding-block:96px">
+    <div class="contact rv">
+      <div style="display:flex;flex-direction:column;gap:14px;min-width:0">
+        <p class="eyebrow">Get in touch</p>
+        <h2 class="serif h2">Questions? <span class="gold">Write to us.</span></h2>
+        <p class="lead" style="font-size:18.5px">Contact us in case you have any questions, or want a one-on-one consultation.</p>
+      </div>
+      <div class="contact-btns">
+        <a class="contact-mail" href="#contact" data-mail>
+          <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+          <span data-mail-text>Email us</span>
+        </a>
+        <a class="contact-wa" href="https://wa.me/919891269433?text=Hi%2C%20I%27m%20interested%20in%20attending%20the%20workshop%2C%20but%20have%20some%20questions." target="_blank" rel="noopener" data-track="whatsapp_contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span>Chat on WhatsApp</span></a>
+      </div>
+      <div class="contact-x">
+        <span class="mono" style="color:var(--gold-dk)">Or message us on X</span>
+        <ul>
+          <li><a href="https://x.com/ankitdewan" target="_blank" rel="noopener"><img src="/images/team-ankit.jpg" alt=""><span><b>Ankit Dewan</b>@ankitdewan</span></a></li>
+          <li><a href="https://x.com/man1sh_golcha" target="_blank" rel="noopener"><img src="/images/team-manish.jpg" alt=""><span><b>Manish Golcha</b>@man1sh_golcha</span></a></li>
+          <li><a href="https://x.com/prashantnhn" target="_blank" rel="noopener"><img src="/images/team-prashant.jpg" alt=""><span><b>Prashant Gautam</b>@prashantnhn</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+
+{{ partial "footer.html" (dict "kind" "workshop") }}
+
+{{ partial "wa.html" (dict "text" "Hi%2C%20I%27m%20interested%20in%20attending%20the%20workshop%2C%20but%20have%20some%20questions.") }}
+
+{{ partial "toast.html" . }}
+
+<script src="/js/workshop.js" defer></script>
+</body>
+</html>
